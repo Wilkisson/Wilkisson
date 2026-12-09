@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Wilkisson 👋
 
-<!--
-**Wilkisson/Wilkisson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer gráfico e empreendedor, em transição para o desenvolvimento de software.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎨 Fundador da **Criativuz Comunicação e Impressos**, em Ceilândia-DF
+- 🎓 Graduado em Análise e Desenvolvimento de Sistemas
+- 📚 Pós-graduação em Engenharia de Software (em fase de conclusão)
+- 🗄️ Estudando **SQL** e desenvolvimento web
+- 🛠️ Construindo projetos a partir de problemas reais do meu próprio negócio
+
+## Projetos em andamento
+
+- [criativuz-banco-de-dados](https://github.com/Wilkisson/criativuz-banco-de-dados): modelagem e consultas SQL para clientes, produtos e pedidos
+
+## Tecnologias que estou aprendendo
+
+SQL · Git · GitHub · HTML · CSS · JavaScript · Python
+
+## Contato
+
+- Instagram da empresa: [@Criativuz.oficial](https://instagram.com/Criativuz.oficial)
